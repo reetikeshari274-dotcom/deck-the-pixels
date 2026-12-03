@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chai & Chaos Holiday Sweater</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Adobe Photoshop Web + Nano Banana</span>
+      <h1>Chai & Chaos Holiday Sweater</h1>
+      <p class="subtitle">Cozy chai vibes, everyday chaos, and a personal avatar tucked inside a knitted mug.</p>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showCard('card', this)">Holiday Card</button>
+      <button class="tab-btn" onclick="showCard('sweater', this)">Sweater + Avatar</button>
+      <button class="tab-btn" onclick="showCard('layers', this)">Layers Anatomy</button>
+    </div>
+
+    <section class="viewer">
+      <img id="display-img" src="holiday-card.jpg" alt="Chai and Chaos Holiday Card" />
+      <p id="caption">Final holiday greeting card with custom typography and avatar blend.</p>
+    </section>
+
+    <section class="actions">
+      <button class="copy-btn" onclick="copyGreeting()">Copy Holiday Greeting</button>
+      <span id="copy-msg"></span>
+    </section>
+
+    <footer>
+      <p>Created by Reeti Keshari &bull; Powered by Chai & Chaos</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

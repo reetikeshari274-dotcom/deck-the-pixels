@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #f4efe6;
+  color: #2b2118;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 720px;
+  width: 100%;
+  background: #fffdf9;
+  border: 2px solid #d9cbb8;
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 12px 30px rgba(43, 33, 24, 0.08);
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  background: #1f5c3f;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  margin-bottom: 0.8rem;
+}
+
+h1 {
+  font-size: 1.9rem;
+  color: #8f2424;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #5c4b3b;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1.4rem;
+}
+
+.tab-btn {
+  padding: 0.6rem 1.1rem;
+  border: 1.5px solid #8f2424;
+  background: transparent;
+  color: #8f2424;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background: #8f2424;
+  color: #fff;
+}
+
+.viewer {
+  background: #f8f4ec;
+  border-radius: 14px;
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.viewer img {
+  max-width: 100%;
+  max-height: 460px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+#caption {
+  margin-top: 0.8rem;
+  font-size: 0.92rem;
+  color: #5c4b3b;
+}
+
+.copy-btn {
+  background: #1f5c3f;
+  color: #fff;
+  border: none;
+  padding: 0.65rem 1.2rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  background: #174630;
+}
+
+#copy-msg {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #1f5c3f;
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 1.8rem;
+  font-size: 0.85rem;
+  color: #7a6856;
+}
